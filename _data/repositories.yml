@@ -1,10 +1,4 @@
 github_repos:
-  - repo: brianlarkins/saws
-    description: OpenSHMEM-accelerated work stealing
-    language: C
-  - repo: brianlarkins/paws
-    description: Portals-accelerated work stealing
-    language: C
-  - repo: brianlarkins/pdht
-    description: Parallel distributed hash table built on Portals 4
-    language: C
+  - brianlarkins/saws
+  - brianlarkins/paws
+  - brianlarkins/pdht
