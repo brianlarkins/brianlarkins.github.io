@@ -1,14 +1,23 @@
-{% assign repo_url =  include.repository | split: '/' %}
+{% comment %}
+  Repository card rendered locally. The public github-readme-stats service that
+  al-folio used for these images went away (DEPLOYMENT_PAUSED, Dec 2026).
+  Data comes from _data/repositories.yml: repo (owner/name), description, language.
+{% endcomment %}
+{% assign repo_url = include.repository.repo | split: '/' %}
+{% case include.repository.language %}
+  {% when 'C' %}{% assign lang_color = '#555555' %}
+  {% when 'C++' %}{% assign lang_color = '#f34b7d' %}
+  {% when 'Python' %}{% assign lang_color = '#3572A5' %}
+  {% when 'Rust' %}{% assign lang_color = '#dea584' %}
+  {% else %}{% assign lang_color = '#8b949e' %}
+{% endcase %}
 
-{% if site.data.repositories.github_users contains repo_url.first %}
-  {% assign show_owner = false %}
-{% else %}
-  {% assign show_owner = true %}
-{% endif %}
-
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.repository }}">
-    <img class="repo-img-light w-100" alt="{{ include.repository }}" src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_light }}&show_owner={{ show_owner }}">
-    <img class="repo-img-dark w-100" alt="{{ include.repository }}" src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_dark }}&show_owner={{ show_owner }}">
+<div class="repo p-2">
+  <a class="repo-card" href="https://github.com/{{ include.repository.repo }}">
+    <div class="repo-card-name"><i class="fa-brands fa-github"></i> {{ include.repository.repo }}</div>
+    <p class="repo-card-desc">{{ include.repository.description }}</p>
+    {% if include.repository.language %}
+    <div class="repo-card-meta"><span class="repo-lang-dot" style="background-color: {{ lang_color }}"></span>{{ include.repository.language }}</div>
+    {% endif %}
   </a>
 </div>

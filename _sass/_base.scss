@@ -384,9 +384,55 @@ footer.sticky-bottom {
 
 // Repositories
 
+.repo {
+  width: 100%;
+}
+
 @media (min-width: 768px) {
   .repo {
     max-width: 50%;
+  }
+}
+
+.repo-card {
+  display: block;
+  height: 100%;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  transition: border-color 0.15s;
+
+  &:hover {
+    text-decoration: none;
+    color: var(--global-text-color);
+    border-color: var(--global-theme-color);
+  }
+
+  .repo-card-name {
+    font-weight: 600;
+    color: var(--global-theme-color);
+  }
+
+  .repo-card-desc {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+
+  .repo-card-meta {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+  }
+
+  .repo-lang-dot {
+    display: inline-block;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-right: 0.35rem;
+    border-radius: 50%;
+    vertical-align: -1px;
   }
 }
 
