@@ -39,6 +39,6 @@ teach because I'm passionate about learning, and in 2021 I received Rhodes Colle
 [More about my teaching &rarr;]({{ '/teaching/' | relative_url }})
 
 Before Rhodes, I taught at Coastal Carolina University, earned my Ph.D. at Ohio
-State, and spent a decade in industry at Bell Labs and two startups. Outside of
+State, and spent a decade in industry at AT&T Bell Labs and two startups. Outside of
 work, I'm into photography, reef keeping, cooking, and coffee. Here are
 [some of my photos]({{ '/photos/' | relative_url }}).
