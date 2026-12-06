@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Associate Professor and Chair of <a href="https://www.cs.rhodes.edu">Computer Science</a> at <a href="https://www.rhodes.edu">Rhodes College</a>
+subtitle: Associate Professor and Chair of <a href="https://cs.rhodes.edu">Computer Science</a> at <a href="https://www.rhodes.edu">Rhodes College</a>
 
 profile:
   align: right
@@ -13,6 +13,7 @@ profile:
     <p>Rhodes College</p>
     <p>2000 N. Parkway</p>
     <p>Memphis, TN 38112</p>
+    <p class="dept-links"><a href="https://cs.rhodes.edu">cs.rhodes.edu</a><br><a href="https://www.rhodes.edu/computer-science">college CS page</a></p>
 
 news: true  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
